@@ -15,7 +15,9 @@
 | [semantica](https://github.com/dapuraaeo/semantica) | Entidade, marca, glossário e conectores (plugue Wikidata) |
 | [schema](https://github.com/dapuraaeo/schema) | Modelos JSON-LD / Schema.org de exemplo para AEO |
 | [blog](https://github.com/dapuraaeo/blog) | Índice e pautas do blog em dapura.ia.br/blog |
-| [docs](https://github.com/dapuraaeo/docs) | Documentação pública: AEO, GEO, llms.txt e método |
+| [docs](https://github.com/dapuraaeo/docs) | Documentação pública: AEO, GEO, llms.txt, método e pacote de expansão (197 arquivos) |
+| [knowledge-graph](https://github.com/dapuraaeo/knowledge-graph) | Grafo de conhecimento: nós, relações e plugue Wikidata |
+| [monitoring](https://github.com/dapuraaeo/monitoring) | Monitoramento de citações em IA e medição AEO |
 
 ## Presença oficial
 
