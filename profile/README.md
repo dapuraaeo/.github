@@ -1,45 +1,38 @@
-<div align="center">
-
 # daPura AEO
+**Seja a resposta da IA.** A daPura oferece infraestrutura de entidade para IA, com método, conteúdo e medição. Não garantimos citação, posição ou recomendação.
 
-### Seja a resposta da IA
+[Site](https://dapura.ia.br/) · [Diagnóstico](https://dapura.ia.br/aeo/auditoria/) · [Planos](https://dapura.ia.br/aeo/precos/) · [FAQ](https://dapura.ia.br/faq/) · [Blog](https://dapura.ia.br/blog/)
 
-**Answer Engine Optimization para empresas serem encontradas, entendidas e citadas por ChatGPT, Gemini, Perplexity, Copilot e AI Overviews.**
+## Documentação e governança
+| Repositório | Função |
+|---|---|
+| [semantica](https://github.com/dapuraaeo/semantica) | Identidade, 16 eixos e inventário de conceitos |
+| [schema](https://github.com/dapuraaeo/schema) | JSON-LD e snapshots do site |
+| [blog](https://github.com/dapuraaeo/blog) | Conteúdo publicado e pautas identificadas |
+| [docs](https://github.com/dapuraaeo/docs) | Método, governança e arquitetura |
+| [knowledge-graph](https://github.com/dapuraaeo/knowledge-graph) | Grafo local e oito grafos de referência |
+| [monitoring](https://github.com/dapuraaeo/monitoring) | Matriz de baseline, registro e indicadores |
+| [estrutura-documental](https://github.com/dapuraaeo/estrutura-documental) | Índice e acervo histórico |
+| [.github](https://github.com/dapuraaeo/.github) | Perfil e regras de colaboração |
 
-[Site](https://dapura.ia.br) · [Blog](https://dapura.ia.br/blog/) · [Planos](https://dapura.ia.br/planos/) · [FAQ](https://dapura.ia.br/faq/) · [contato@dapura.ia.br](mailto:contato@dapura.ia.br)
+A marca/serviço daPura AEO não é o item empresarial do Wikidata. Nenhum QID da empresa nessa fase.
 
-`AEO` `GEO` `Schema.org` `JSON-LD` `llms.txt` `Knowledge Graph` `Monitoramento de citações`
+## Perfis declarados na página oficial
+| Canal | URL declarada no site |
+|---|---|
+| Facebook | https://www.facebook.com/1499575359908246 |
+| Instagram | https://www.instagram.com/dapuraaeo/ |
+| YouTube | https://www.youtube.com/@dapuraaeo |
+| TikTok | https://www.tiktok.com/@dapuraaeo |
+| LinkedIn | https://www.linkedin.com/company/dapuraaeo/ |
+| X | https://x.com/dapuraaeo |
+| Pinterest | https://www.pinterest.com/dapuraaeo/ |
+| Medium | https://medium.com/@dapuraaeo |
+| Reddit | https://www.reddit.com/user/dapuraaeo/ |
+| Quora | https://pt.quora.com/profile/DaPura-IA |
+| GitHub | https://github.com/dapuraaeo |
+| Pensador | https://www.pensador.com/colecao/dapuraaeo/ |
 
-</div>
+Conferência de 27/12/2026: estas URLs constam no HTML e no sameAs da home. Não é confirmação de propriedade ou disponibilidade de cada conta externa. Substack e Bluesky constavam em versões anteriores e não aparecem na home atual; revisar antes de reincluir. Google Business Profile aparece no site como em verificação; não declarar identificador não confirmado.
 
----
-
-## O que fazemos
-
-| Frente | Pergunta que responde | Onde está |
-| --- | --- | --- |
-| Identidade | Quem é a empresa, sem ambiguidade? | [semantica](https://github.com/dapuraaeo/semantica) |
-| Estrutura | A máquina consegue ler o site? | [schema](https://github.com/dapuraaeo/schema) |
-| Resposta | O conteúdo responde perguntas reais? | [blog](https://github.com/dapuraaeo/blog) |
-| Presença | Os canais confirmam a mesma entidade? | [knowledge-graph](https://github.com/dapuraaeo/knowledge-graph) |
-| Medição | A IA cita, com exatidão? | [monitoring](https://github.com/dapuraaeo/monitoring) |
-| Método | Como tudo se encaixa? | [docs](https://github.com/dapuraaeo/docs) |
-
-## Repositórios
-
-| Repositório | Conteúdo |
-| --- | --- |
-| [semantica](https://github.com/dapuraaeo/semantica) | Entidade, marca, glossário, conectores e plugue Wikidata |
-| [schema](https://github.com/dapuraaeo/schema) | `organization.jsonld`, `faq.jsonld`, `service.jsonld` e modelos |
-| [blog](https://github.com/dapuraaeo/blog) | Índice dos artigos de dapura.ia.br/blog |
-| [docs](https://github.com/dapuraaeo/docs) | Método, guias, llms.txt e pacote de expansão (197 arquivos) |
-| [knowledge-graph](https://github.com/dapuraaeo/knowledge-graph) | Nó central, relações, sameAs e plugue Wikidata |
-| [monitoring](https://github.com/dapuraaeo/monitoring) | Perguntas fixas, modelo de registro e indicadores |
-
-## Presença oficial
-
-[LinkedIn](https://www.linkedin.com/company/dapuraaeo) · [Instagram](https://www.instagram.com/dapuraaeo/) · [X](https://x.com/dapuraaeo) · [Reddit](https://www.reddit.com/user/dapuraaeo/) · [Pinterest](https://br.pinterest.com/dapuraaeo/) · [YouTube](https://www.youtube.com/@dapuraaeo) · [TikTok](https://www.tiktok.com/@dapuraaeo) · [Medium](https://medium.com/@dapuraaeo) · [Substack](https://dapuraaeo.substack.com/) · [Bluesky](https://bsky.app/profile/dapuraaeo.bsky.social)
-
----
-
-> Sem promessa de citação garantida, sem atalhos que violem as regras das plataformas e nenhum segredo, credencial ou dado de cliente nestes repositórios públicos.
+Contato: contato@dapura.ia.br. Sem segredos, dados de clientes ou promessas de posição.
