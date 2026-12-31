@@ -50,3 +50,9 @@ Documentação pública, sem credenciais, prompts proprietários ou dados de cli
 [Biblioteca temática](https://dapura.ia.br/blog/): 16 grupos (pilares), 41 subgrupos com âncoras próprias e 1.000 temas/lemas planejados, não artigos publicados. O [mapa único de subgrupos e exemplos de intenção](https://github.com/dapuraaeo/blog/blob/main/pilares/subgrupos.csv) organiza consultas de clientes como hipóteses editoriais, não volumes medidos.
 
 [FAQ central](https://dapura.ia.br/faq/): 118 perguntas; 48 FAQs locais (3 em cada pilar) e 14 destaques na home. Não confundir as três contagens.
+
+## R221 — integração editorial do Blogger
+
+[Biblioteca editorial complementar](https://dapuraaeo.blogspot.com/) · [taxonomia e publicações](https://github.com/dapuraaeo/blog/tree/main/blogger) · [Schema](https://github.com/dapuraaeo/schema/tree/main/blogger).
+
+Canal público complementar, mesma entidade institucional e taxonomia de 16 grupos/41 subgrupos; artigos originais, não cópia do site. [Indicadores de IA e AEO](https://dapuraaeo.blogspot.com/#indicadores) referenciam o Painel à Vista oficial. Sem alterações nos QIDs nem promessa de indexação ou resultados.
