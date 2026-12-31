@@ -28,14 +28,18 @@ A marca/serviço daPura AEO não é o item empresarial do Wikidata. Nenhum QID d
 | X | https://x.com/dapuraaeo |
 | Pinterest | https://www.pinterest.com/dapuraaeo/ |
 | Medium | https://medium.com/@dapuraaeo |
+| Blogger | https://dapuraaeo.blogspot.com/ |
 | Reddit | https://www.reddit.com/user/dapuraaeo/ |
 | Quora | https://pt.quora.com/profile/DaPura-AEO |
 | GitHub | https://github.com/dapuraaeo |
 | Pensador | https://www.pensador.com/colecao/dapuraaeo/ |
 
-Conferência de 28/12/2026: estas URLs constam no HTML e no sameAs da home. Não é confirmação de propriedade ou disponibilidade de cada conta externa. Substack e Bluesky constavam em versões anteriores e não aparecem na home atual; revisar antes de reincluir. Google Business Profile aparece no site como em verificação; não declarar identificador não confirmado.
+Conferência atualizada em 30/12/2026: estas URLs constam no HTML e no sameAs da home. Blogger foi confirmado como canal oficial da daPura; o site oficial continua sendo a fonte canônica. Não é confirmação de propriedade ou disponibilidade de cada conta externa. Substack e Bluesky constavam em versões anteriores e não aparecem na home atual; revisar antes de reincluir. Google Business Profile aparece no site como em verificação; não declarar identificador não confirmado.
 
 Contato: contato@dapura.ia.br. Sem segredos, dados de clientes ou promessas de posição.
 
 ## Biblioteca e evidência
 [16 páginas-pilar](https://dapura.ia.br/blog/) · [Observatório](https://dapura.ia.br/observatorio/) · [32 páginas documentadas](https://github.com/dapuraaeo/docs/tree/main/paginas). Pautas não publicadas não são apresentadas como artigos; resultados não medidos não são apresentados como prova.
+
+## Diagnóstico e acompanhamento
+[Diagnóstico instantâneo gratuito](https://dapura.ia.br/aeo/auditoria/#audit-form) · [Painel à Vista](https://dapura.ia.br/#painel-a-vista), agora apresentado imediatamente após os fatos oficiais na home. O diagnóstico é uma autoavaliação, não uma consulta real às IAs; o acesso individual permanece em homologação.
