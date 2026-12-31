@@ -1,45 +1,44 @@
 # daPura AEO
-**Seja a resposta da IA.** A daPura oferece infraestrutura de entidade para IA, com método, conteúdo e medição. Não garantimos citação, posição ou recomendação.
 
-[Site](https://dapura.ia.br/) · [Diagnóstico](https://dapura.ia.br/aeo/auditoria/) · [Planos](https://dapura.ia.br/aeo/precos/) · [FAQ](https://dapura.ia.br/faq/) · [Blog](https://dapura.ia.br/blog/)
+**Seja a resposta da IA.**
 
-## Documentação e governança
-| Repositório | Função |
+Infraestrutura de entidade para IA: estruturamos empresas para serem compreendidas, citadas e potencialmente recomendadas por mecanismos de resposta baseados em inteligência artificial, com monitoramento mensal de citações.
+
+[**Site oficial**](https://dapura.ia.br/) · [**Diagnóstico instantâneo gratuito**](https://dapura.ia.br/aeo/auditoria/#audit-form) · [**Painel à Vista**](https://dapura.ia.br/#painel-a-vista) · [Planos](https://dapura.ia.br/aeo/precos/) · [FAQ](https://dapura.ia.br/faq/)
+
+## Canais oficiais
+
+- **Editorial e conhecimento:** [Blog institucional](https://dapura.ia.br/blog/) · [LinkedIn](https://www.linkedin.com/company/dapuraaeo/) · [Medium](https://medium.com/@dapuraaeo) · [Blogger](https://dapuraaeo.blogspot.com/) · [Quora](https://pt.quora.com/profile/DaPura-AEO) · [Reddit](https://www.reddit.com/user/dapuraaeo/) · [Pensador](https://www.pensador.com/colecao/dapuraaeo/)
+- **Audiovisual e redes sociais:** [YouTube](https://www.youtube.com/@dapuraaeo) · [Instagram](https://www.instagram.com/dapuraaeo/) · [Facebook](https://www.facebook.com/1499575359908246) · [TikTok](https://www.tiktok.com/@dapuraaeo) · [X](https://x.com/dapuraaeo) · [Pinterest](https://www.pinterest.com/dapuraaeo/)
+- **Documentação técnica:** [GitHub](https://github.com/dapuraaeo)
+
+O site institucional é a fonte canônica. Os 13 canais externos acima integram o sameAs da organização no site, com conferência atualizada em 30/12/2026. O Blogger é um canal oficial complementar. A lista não comprova disponibilidade de todas as contas em tempo real, indexação ou preferência dos motores. O Perfil da Empresa no Google está em verificação; não declaramos um identificador não confirmado. Substack e Bluesky não aparecem na home vigente.
+
+## Conheça o método
+
+| O que você quer entender | Onde consultar |
 |---|---|
-| [semantica](https://github.com/dapuraaeo/semantica) | Identidade, 16 eixos e inventário de conceitos |
-| [schema](https://github.com/dapuraaeo/schema) | JSON-LD e snapshots do site |
-| [blog](https://github.com/dapuraaeo/blog) | Conteúdo publicado e pautas identificadas |
-| [docs](https://github.com/dapuraaeo/docs) | Método, governança e arquitetura |
-| [knowledge-graph](https://github.com/dapuraaeo/knowledge-graph) | Grafo local e oito grafos de referência |
-| [monitoring](https://github.com/dapuraaeo/monitoring) | Matriz de baseline, registro e indicadores |
-| [estrutura-documental](https://github.com/dapuraaeo/estrutura-documental) | Índice e acervo histórico |
-| [.github](https://github.com/dapuraaeo/.github) | Perfil e regras de colaboração |
+| O que é AEO e como funciona o serviço | [Método e documentação](https://github.com/dapuraaeo/docs) |
+| Como identificar e relacionar conceitos | [Engenharia semântica](https://github.com/dapuraaeo/semantica) |
+| Como representar informações estruturadas | [Schema e snapshots](https://github.com/dapuraaeo/schema) |
+| Como organizar entidades e relações | [Grafo de conhecimento](https://github.com/dapuraaeo/knowledge-graph) |
+| Como interpretar a presença em IA | [Monitoramento e indicadores](https://github.com/dapuraaeo/monitoring) |
+| Como conectar conteúdos e fontes | [Biblioteca editorial](https://github.com/dapuraaeo/blog) |
+| Como navegar pelo acervo de referência | [Estrutura documental e rastreabilidade](https://github.com/dapuraaeo/estrutura-documental) |
+| Como contribuir com a documentação | [Governança e colaboração](https://github.com/dapuraaeo/.github) |
 
-A marca/serviço daPura AEO não é o item empresarial do Wikidata. Nenhum QID da empresa nessa fase.
+## Diagnóstico, evidências e acompanhamento
 
-## Perfis declarados na página oficial
-| Canal | URL declarada no site |
-|---|---|
-| Facebook | https://www.facebook.com/1499575359908246 |
-| Instagram | https://www.instagram.com/dapuraaeo/ |
-| YouTube | https://www.youtube.com/@dapuraaeo |
-| TikTok | https://www.tiktok.com/@dapuraaeo |
-| LinkedIn | https://www.linkedin.com/company/dapuraaeo/ |
-| X | https://x.com/dapuraaeo |
-| Pinterest | https://www.pinterest.com/dapuraaeo/ |
-| Medium | https://medium.com/@dapuraaeo |
-| Blogger | https://dapuraaeo.blogspot.com/ |
-| Reddit | https://www.reddit.com/user/dapuraaeo/ |
-| Quora | https://pt.quora.com/profile/DaPura-AEO |
-| GitHub | https://github.com/dapuraaeo |
-| Pensador | https://www.pensador.com/colecao/dapuraaeo/ |
+- [Diagnóstico instantâneo gratuito](https://dapura.ia.br/aeo/auditoria/#audit-form): autoavaliação declarada de prontidão digital, sem consultar IAs.
+- [Painel à Vista](https://dapura.ia.br/#painel-a-vista): apresentação de indicadores de AEO e presença em IA, conforme o plano e a efetiva liberação. A área individual permanece em homologação.
+- [Biblioteca temática](https://dapura.ia.br/blog/): 16 páginas-pilar verificadas.
+- [Observatório](https://dapura.ia.br/observatorio/): metodologia e evidências publicadas.
+- [32 dossiês de páginas públicas](https://github.com/dapuraaeo/docs/tree/main/paginas) · [Snapshots JSON-LD](https://github.com/dapuraaeo/schema/tree/main/snapshots).
 
-Conferência atualizada em 30/12/2026: estas URLs constam no HTML e no sameAs da home. Blogger foi confirmado como canal oficial da daPura; o site oficial continua sendo a fonte canônica. Não é confirmação de propriedade ou disponibilidade de cada conta externa. Substack e Bluesky constavam em versões anteriores e não aparecem na home atual; revisar antes de reincluir. Google Business Profile aparece no site como em verificação; não declarar identificador não confirmado.
+O diagnóstico instantâneo não substitui a auditoria de presença em IA. Indicadores observados não representam garantia de citação, posição, recomendação ou receita. Pautas não publicadas não são apresentadas como artigos; resultados não medidos não são apresentados como prova. A organização da daPura e seu serviço não devem ser confundidos com um item da empresa no Wikidata; não declaramos QID empresarial nesta etapa.
 
-Contato: contato@dapura.ia.br. Sem segredos, dados de clientes ou promessas de posição.
+## Contato
 
-## Biblioteca e evidência
-[16 páginas-pilar](https://dapura.ia.br/blog/) · [Observatório](https://dapura.ia.br/observatorio/) · [32 páginas documentadas](https://github.com/dapuraaeo/docs/tree/main/paginas). Pautas não publicadas não são apresentadas como artigos; resultados não medidos não são apresentados como prova.
+**[contato@dapura.ia.br](mailto:contato@dapura.ia.br)** · Brasil · [dapura.ia.br](https://dapura.ia.br/)
 
-## Diagnóstico e acompanhamento
-[Diagnóstico instantâneo gratuito](https://dapura.ia.br/aeo/auditoria/#audit-form) · [Painel à Vista](https://dapura.ia.br/#painel-a-vista), agora apresentado imediatamente após os fatos oficiais na home. O diagnóstico é uma autoavaliação, não uma consulta real às IAs; o acesso individual permanece em homologação.
+Documentação pública, sem credenciais, prompts proprietários ou dados de clientes.
